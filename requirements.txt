@@ -1,0 +1,5 @@
+requests==2.32.4
+confluent-kafka==2.10.1
+python-dotenv==1.1.1
+pandas==2.3.2
+pytest==8.4.2
